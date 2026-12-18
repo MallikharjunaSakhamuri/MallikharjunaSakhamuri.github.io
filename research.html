@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Mallikharjuna Rao Sakhamuri</title>
+<meta name="description" content="Research by Dr Mallikharjuna Rao Sakhamuri: RANControl, an AI xApp for Open RAN, and doctoral work on graph deep learning for computational immunology.">
+<link rel="canonical" href="https://mallikharjunasakhamuri.github.io/research.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Research | Mallikharjuna Rao Sakhamuri">
+<meta property="og:description" content="Research by Dr Mallikharjuna Rao Sakhamuri: RANControl, an AI xApp for Open RAN, and doctoral work on graph deep learning for computational immunology.">
+<meta property="og:url" content="https://mallikharjunasakhamuri.github.io/research.html">
+<meta property="og:image" content="https://mallikharjunasakhamuri.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="home" href="index.html">Malli Sakhamuri</a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="research.html" aria-current="page">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+
+<div class="title">
+  <h1>Research</h1>
+  <p class="lead">I work on AI for complex, connected systems: currently Open RAN mobile networks and, in my PhD, the molecular interactions behind the immune response.</p>
+</div>
+
+<section class="band split" id="rancontrol" aria-labelledby="ran">
+  <div><h2 id="ran">RANControl</h2></div>
+  <div class="body">
+    <p class="lead">An intelligent xApp that helps Open RAN networks anticipate service degradation and protect performance-critical services.</p>
+    <p>RANControl is designed for the near-real-time RAN Intelligent Controller. It observes network and service conditions, identifies services at risk, and applies supported control actions to protect them, while balancing their needs against overall use of radio resources.</p>
+    <p>The project runs from 2026 to 2028 and combines research with commercialisation. It is led by Dr Shagufta Henna at Atlantic Technological University, within the ARC Hub for ICT.</p>
+    <p>I welcome contact from researchers, network operators and RAN technology companies. <a href="mailto:mallikharjunarao.sakhamuri@atu.ie?subject=RANControl">Email me about RANControl</a> or visit the <a href="https://mallikharjunasakhamuri.github.io/rancontrol-site/">RANControl website</a>.</p>
+    <p class="fund">RANControl is supported by Research Ireland through ARC Hub for ICT. The ARC Hub for ICT is co-funded by the Government of Ireland and the European Union through the ERDF Southern, Eastern &amp; Midland Regional Programme 2021-2027.</p>
+  </div>
+</section>
+
+<section class="band mist split" aria-labelledby="phd">
+  <div>
+    <h2 id="phd">Doctoral research</h2>
+    <p>Graph modelling and graph-based deep learning for computational immunology, with a focus on the innate immune response.</p>
+    <p>Supervised by Dr Shagufta Henna, Dr Leo Creedon and Dr Kevin Meehan, and funded by the Postgraduate Research Training Programme in Modelling and Computation for Health and Society (MOCHAS).</p>
+    <p><a href="https://github.com/MallikharjunaSakhamuri/graph-immunology-thesis">Thesis code and summary</a></p>
+  </div>
+  <ul class="mods">
+    <li>
+      <h3>Graph models of HLA-peptide interaction</h3>
+      <p>Represents HLA-peptide complexes as graphs and refines the graph structure during training, so that learning stays stable when the interaction data are noisy or incomplete. Subgraph sampling by influence maximisation reduces the cost of working with large graphs.</p>
+      <div class="src"><a href="https://doi.org/10.1109/SMARTCOMP65954.2025.00075">SMARTCOMP 2025</a> <a href="https://doi.org/10.1109/AICS60730.2023.10470895">AICS 2023</a> <a href="https://doi.org/10.1109/ISSC59246.2023.10162112">ISSC 2023</a></div>
+    </li>
+    <li>
+      <h3>Interactions as the learning signal</h3>
+      <p>Moves the focus from atoms to the interactions between them. A weighted dual hypergraph transformation turns edges into nodes, so the model learns directly from the strength and character of each interaction.</p>
+      <div class="src"><a href="https://doi.org/10.1016/j.rineng.2025.104443">Results in Engineering 2025</a> <a href="https://github.com/MallikharjunaSakhamuri/EdgeRepresentationDHT" aria-label="Code for interactions as the learning signal">Code</a></div>
+    </li>
+    <li>
+      <h3>Self-supervised and generative learning on molecules</h3>
+      <p>Learns transferable molecular representations from unlabelled data, for problems where labelled data are scarce. Generative adversarial augmentation is combined with contrastive learning and a momentum encoder.</p>
+      <div class="src"><a href="https://doi.org/10.1109/ISSC61953.2024.10603046">ISSC 2024</a> <a href="https://doi.org/10.2139/ssrn.5358497">Preprint</a> <a href="https://github.com/MallikharjunaSakhamuri/GMACORETM" aria-label="Code for self-supervised and generative learning on molecules">Code</a></div>
+    </li>
+    <li>
+      <h3>Explaining bias in molecular prediction</h3>
+      <p>Uses explainability methods to trace how bias in benchmark and synthetic data reaches a model’s predictions, and to make those effects visible to the people who use the models.</p>
+      <div class="src"><a href="https://github.com/MallikharjunaSakhamuri/XAIGMACORETM" aria-label="Code for explaining bias in molecular prediction">Code</a></div>
+    </li>
+    <li>
+      <h3>Capsule graph networks for protein-ligand binding</h3>
+      <p>Predicts binding affinity with capsule networks that distinguish bonds within the protein, bonds within the ligand and contacts between the two.</p>
+      <div class="src"><a href="https://github.com/MallikharjunaSakhamuri/CapsuleNetwork" aria-label="Code for capsule graph networks for protein-ligand binding">Code</a></div>
+    </li>
+  </ul>
+</section>
+</main>
+<footer class="contact" id="contact">
+  <h2>Contact</h2>
+  <p class="collab">I welcome research collaborations and joint funding applications in trustworthy AI, graph learning and AI for networks.</p>
+  <a class="mail" href="mailto:mallikharjunarao.sakhamuri@atu.ie">mallikharjunarao.sakhamuri@atu.ie</a>
+  <address>WiSAR Lab, Atlantic Technological University, Port Road, Letterkenny, Co. Donegal, F92 FC93, Ireland</address>
+  <div class="foot">
+    <p>Mallikharjuna Rao Sakhamuri</p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/mallikharjuna-sakhamuri/">LinkedIn</a></li>
+      <li><a href="https://orcid.org/0000-0001-6033-9530">ORCID</a></li>
+      <li><a href="https://pure.atu.ie/en/persons/mallikharjuna-rao-sakhamuri">ATU research profile</a></li>
+      <li><a href="https://github.com/MallikharjunaSakhamuri">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
